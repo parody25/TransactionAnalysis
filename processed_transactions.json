@@ -1,0 +1,333 @@
+{
+  "account": {
+    "number": "XX 5008",
+    "balance": 11905.2,
+    "type": "Savings Account"
+  },
+  "transactions": [
+    {
+      "id": 1,
+      "name": "ELECTRICITY BILL PAYMENT",
+      "amount": 1200.0,
+      "category": "utilities",
+      "date": "2023-11-12"
+    },
+    {
+      "id": 2,
+      "name": "DUBAI MALL SHOPPING",
+      "amount": 850.5,
+      "category": "shopping",
+      "date": "2023-11-10"
+    },
+    {
+      "id": 3,
+      "name": "NETFLIX SUBSCRIPTION",
+      "amount": 250.0,
+      "category": "entertainment",
+      "date": "2023-11-05"
+    },
+    {
+      "id": 4,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-11-01"
+    },
+    {
+      "id": 5,
+      "name": "CARREFOUR GROCERIES",
+      "amount": 75.3,
+      "category": "grocery",
+      "date": "2023-10-28"
+    },
+    {
+      "id": 6,
+      "name": "WATER AND SEWAGE BILL",
+      "amount": 300.0,
+      "category": "utilities",
+      "date": "2023-10-12"
+    },
+    {
+      "id": 7,
+      "name": "STARBUCKS COFFEE",
+      "amount": 120.75,
+      "category": "dining",
+      "date": "2023-10-08"
+    },
+    {
+      "id": 8,
+      "name": "FREELANCE PROJECT PAYMENT",
+      "amount": 2000.0,
+      "category": "others",
+      "date": "2023-10-05"
+    },
+    {
+      "id": 9,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-10-01"
+    },
+    {
+      "id": 10,
+      "name": "EMIRATES FUEL STATION",
+      "amount": 650.25,
+      "category": "transportation",
+      "date": "2023-09-10"
+    },
+    {
+      "id": 11,
+      "name": "DU TELECOM BILL",
+      "amount": 420.0,
+      "category": "utilities",
+      "date": "2023-09-07"
+    },
+    {
+      "id": 12,
+      "name": "AMAZON PRIME MEMBERSHIP",
+      "amount": 89.99,
+      "category": "entertainment",
+      "date": "2023-09-03"
+    },
+    {
+      "id": 13,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-09-01"
+    },
+    {
+      "id": 14,
+      "name": "LULU HYPERMARKET",
+      "amount": 125.5,
+      "category": "grocery",
+      "date": "2023-08-12"
+    },
+    {
+      "id": 15,
+      "name": "GYM MEMBERSHIP",
+      "amount": 350.0,
+      "category": "entertainment",
+      "date": "2023-08-08"
+    },
+    {
+      "id": 16,
+      "name": "UBER RIDE",
+      "amount": 150.75,
+      "category": "transportation",
+      "date": "2023-08-05"
+    },
+    {
+      "id": 17,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-08-01"
+    },
+    {
+      "id": 18,
+      "name": "AIRLINE TICKETS - EMIRATES",
+      "amount": 2200.0,
+      "category": "travel",
+      "date": "2023-07-10"
+    },
+    {
+      "id": 19,
+      "name": "HOTEL BOOKING",
+      "amount": 500.0,
+      "category": "travel",
+      "date": "2023-07-07"
+    },
+    {
+      "id": 20,
+      "name": "RESTAURANT DINNER",
+      "amount": 250.0,
+      "category": "dining",
+      "date": "2023-07-03"
+    },
+    {
+      "id": 21,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-07-01"
+    },
+    {
+      "id": 22,
+      "name": "MOBILE PHONE PURCHASE",
+      "amount": 350.75,
+      "category": "others",
+      "date": "2023-06-12"
+    },
+    {
+      "id": 23,
+      "name": "INTERNET BILL",
+      "amount": 120.0,
+      "category": "utilities",
+      "date": "2023-06-08"
+    },
+    {
+      "id": 24,
+      "name": "PHARMACY PURCHASE",
+      "amount": 85.5,
+      "category": "medical",
+      "date": "2023-06-05"
+    },
+    {
+      "id": 25,
+      "name": "RENT TRANSFER - LANDLORD",
+      "amount": 1500.0,
+      "category": "housing",
+      "date": "2023-06-01"
+    },
+    {
+      "id": 26,
+      "name": "REFERENCE LETTER CHARGES",
+      "amount": 5.51,
+      "category": "fees",
+      "date": "2023-06-01"
+    }
+  ],
+  "spendCategories": [
+    {
+      "category": "housing",
+      "color": "bg-red-400",
+      "transactionsCount": 6,
+      "amount": 9000.0,
+      "percent": 47.1
+    },
+    {
+      "category": "travel",
+      "color": "bg-indigo-400",
+      "transactionsCount": 2,
+      "amount": 2700.0,
+      "percent": 14.1
+    },
+    {
+      "category": "others",
+      "color": "bg-gray-400",
+      "transactionsCount": 2,
+      "amount": 2350.75,
+      "percent": 12.3
+    },
+    {
+      "category": "utilities",
+      "color": "bg-blue-400",
+      "transactionsCount": 4,
+      "amount": 2040.0,
+      "percent": 10.7
+    },
+    {
+      "category": "shopping",
+      "color": "bg-purple-300",
+      "transactionsCount": 1,
+      "amount": 850.5,
+      "percent": 4.5
+    },
+    {
+      "category": "transportation",
+      "color": "bg-green-400",
+      "transactionsCount": 2,
+      "amount": 801.0,
+      "percent": 4.2
+    },
+    {
+      "category": "entertainment",
+      "color": "bg-pink-400",
+      "transactionsCount": 3,
+      "amount": 689.99,
+      "percent": 3.6
+    },
+    {
+      "category": "dining",
+      "color": "bg-yellow-400",
+      "transactionsCount": 2,
+      "amount": 370.75,
+      "percent": 1.9
+    },
+    {
+      "category": "grocery",
+      "color": "bg-purple-400",
+      "transactionsCount": 2,
+      "amount": 200.8,
+      "percent": 1.1
+    },
+    {
+      "category": "medical",
+      "color": "bg-purple-400",
+      "transactionsCount": 1,
+      "amount": 85.5,
+      "percent": 0.4
+    },
+    {
+      "category": "fees",
+      "color": "bg-gray-400",
+      "transactionsCount": 1,
+      "amount": 5.51,
+      "percent": 0.0
+    }
+  ],
+  "spendTrends": [
+    {
+      "value": 2061.76,
+      "label": "Jun"
+    },
+    {
+      "value": 4450.0,
+      "label": "Jul"
+    },
+    {
+      "value": 2126.25,
+      "label": "Aug"
+    },
+    {
+      "value": 2660.24,
+      "label": "Sep"
+    },
+    {
+      "value": 3996.05,
+      "label": "Oct"
+    },
+    {
+      "value": 3800.5,
+      "label": "Nov"
+    }
+  ],
+  "pieData": [
+    {
+      "value": 47,
+      "color": "#009FFF",
+      "gradientCenterColor": "#006DFF",
+      "category": "housing",
+      "focused": true
+    },
+    {
+      "value": 14,
+      "color": "#93FCF8",
+      "gradientCenterColor": "#3BE9DE",
+      "category": "travel",
+      "focused": true
+    },
+    {
+      "value": 12,
+      "color": "#BDB2FA",
+      "gradientCenterColor": "#8F80F3",
+      "category": "others",
+      "focused": true
+    },
+    {
+      "value": 11,
+      "color": "#FFA5BA",
+      "gradientCenterColor": "#FF7F97",
+      "category": "utilities",
+      "focused": true
+    },
+    {
+      "value": 16,
+      "color": "#D3D3D3",
+      "gradientCenterColor": "#A9A9A9",
+      "category": "others",
+      "focused": true
+    }
+  ]
+}

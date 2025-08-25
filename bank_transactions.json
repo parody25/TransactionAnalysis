@@ -1,0 +1,234 @@
+{
+	"data": {
+		"accountTransaction": [
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-11-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1200.00",
+				"transactionDate": "2023-11-12",
+				"transactionType": "DR",
+				"transactionDesc": "ELECTRICITY BILL PAYMENT",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "850.50",
+				"transactionDate": "2023-11-10",
+				"transactionType": "DR",
+				"transactionDesc": "DUBAI MALL SHOPPING",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "250.00",
+				"transactionDate": "2023-11-05",
+				"transactionType": "DR",
+				"transactionDesc": "NETFLIX SUBSCRIPTION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-11-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "75.30",
+				"transactionDate": "2023-10-28",
+				"transactionType": "DR",
+				"transactionDesc": "CARREFOUR GROCERIES",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-10-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "300.00",
+				"transactionDate": "2023-10-12",
+				"transactionType": "DR",
+				"transactionDesc": "WATER AND SEWAGE BILL",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "120.75",
+				"transactionDate": "2023-10-08",
+				"transactionType": "DR",
+				"transactionDesc": "STARBUCKS COFFEE",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "2000.00",
+				"transactionDate": "2023-10-05",
+				"transactionType": "CR",
+				"transactionDesc": "FREELANCE PROJECT PAYMENT",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-10-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-09-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "650.25",
+				"transactionDate": "2023-09-10",
+				"transactionType": "DR",
+				"transactionDesc": "EMIRATES FUEL STATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "420.00",
+				"transactionDate": "2023-09-07",
+				"transactionType": "DR",
+				"transactionDesc": "DU TELECOM BILL",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "89.99",
+				"transactionDate": "2023-09-03",
+				"transactionType": "DR",
+				"transactionDesc": "AMAZON PRIME MEMBERSHIP",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-09-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-08-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "125.50",
+				"transactionDate": "2023-08-12",
+				"transactionType": "DR",
+				"transactionDesc": "LULU HYPERMARKET",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "350.00",
+				"transactionDate": "2023-08-08",
+				"transactionType": "DR",
+				"transactionDesc": "GYM MEMBERSHIP",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "150.75",
+				"transactionDate": "2023-08-05",
+				"transactionType": "DR",
+				"transactionDesc": "UBER RIDE",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-08-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-07-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "2200.00",
+				"transactionDate": "2023-07-10",
+				"transactionType": "DR",
+				"transactionDesc": "AIRLINE TICKETS - EMIRATES",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "500.00",
+				"transactionDate": "2023-07-07",
+				"transactionType": "DR",
+				"transactionDesc": "HOTEL BOOKING",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "250.00",
+				"transactionDate": "2023-07-03",
+				"transactionType": "DR",
+				"transactionDesc": "RESTAURANT DINNER",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-07-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "4500.00",
+				"transactionDate": "2023-06-15",
+				"transactionType": "CR",
+				"transactionDesc": "SALARY CREDIT - ABC CORPORATION",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "350.75",
+				"transactionDate": "2023-06-12",
+				"transactionType": "DR",
+				"transactionDesc": "MOBILE PHONE PURCHASE",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "120.00",
+				"transactionDate": "2023-06-08",
+				"transactionType": "DR",
+				"transactionDesc": "INTERNET BILL",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "85.50",
+				"transactionDate": "2023-06-05",
+				"transactionType": "DR",
+				"transactionDesc": "PHARMACY PURCHASE",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "1500.00",
+				"transactionDate": "2023-06-01",
+				"transactionType": "DR",
+				"transactionDesc": "RENT TRANSFER - LANDLORD",
+				"currencyName": "AED"
+			},
+			{
+				"transactionAmount": "5.51",
+				"transactionDate": "2023-06-01",
+				"transactionType": "DR",
+				"transactionDesc": "REFERENCE LETTER CHARGES",
+				"currencyName": "AED"
+			}
+		]
+	},
+	"result": {
+		"resultCode": "0",
+		"resultDes": "Result Successfully Returned"
+	}
+}
